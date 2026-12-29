@@ -1,5 +1,5 @@
 ## My Details...
-<img src="https://logo.clearbit.com/bcs.org" width="45" height="45" alt="BCS"> height="45" alt="BCS">
+<img src="https://img.shields.io/badge/BCS-006B3F?style=flat-square&logoColor=white" height="45" alt="BCS">
 
 •👨‍🎓 Hi there Im BCS PGD (British Coputer Society) graduate
 
