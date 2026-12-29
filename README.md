@@ -1,4 +1,5 @@
-##👨‍🎓 Hi there Im BCS PGD (British Coputer Society) graduate.
+👨‍🎓 Hi there Im BCS PGD (British Coputer Society) graduate
+📩 How to contact me janithsarangabcs@gmail.com
 
 <!--
 **WijekoonJanithBCS/WijekoonJanithBCS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
