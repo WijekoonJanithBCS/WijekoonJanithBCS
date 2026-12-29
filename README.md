@@ -1,5 +1,5 @@
 •👨‍🎓 Hi there Im BCS PGD (British Coputer Society) graduate
-<img src="images/bcs-logo.png" width="100" alt="BCS - The Chartered Institute for IT">
+<img src="https://img.shields.io/badge/BCS-The_Chartered_Institute_for_IT-006B3F?style=for-the-badge" height="45" alt="BCS">
 
 •📲 My Linkedin Profile 
 
