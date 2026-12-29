@@ -1,7 +1,7 @@
 ## My Details...
 <img src="https://www.google.com/s2/favicons?domain=bcs.org&sz=128" width="45" height="45" alt="BCS">
 
-•👨‍🎓 Hi there Im BCS PGD (British Coputer Society) graduate
+•👨‍🎓 Hi there Im BCS PGD (British Computer Society) graduate
 
 •📲 My Linkedin Profile 
 
